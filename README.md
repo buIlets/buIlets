@@ -3,5 +3,5 @@
 </p>
 
 <p align="center">
-<img width="300" alt="ghost" src="https://github.com/user-attachments/assets/a8980ddd-51b3-4de9-b0bf-9f3c2cefb149" />
+<img width="480" src="https://github.com/user-attachments/assets/ee613caa-b758-4a88-a350-97c7e9b3c37e" />
 </p>
