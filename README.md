@@ -3,5 +3,5 @@
 </p>
 
 <p align="center">
-<img width="480" src="https://github.com/user-attachments/assets/ee613caa-b758-4a88-a350-97c7e9b3c37e" />
+<img width="375" src="https://github.com/user-attachments/assets/ee613caa-b758-4a88-a350-97c7e9b3c37e" />
 </p>
